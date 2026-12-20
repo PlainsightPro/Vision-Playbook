@@ -39,7 +39,7 @@ Claude Code connects to the Brain over MCP. Authentication uses your `@plainsigh
 For every project on your machine (recommended), run this once:
 
 ```bash
-claude mcp add --transport http --scope user plainsight-brain https://barabas.plainsight.pro/mcp
+claude mcp add --transport http --scope user plainsight-brain https://brain.plainsight.pro/mcp
 ```
 
 That's it: no tokens, no secrets, no local server to run.
@@ -52,7 +52,7 @@ That's it: no tokens, no secrets, no local server to run.
       "mcpServers": {
         "plainsight-brain": {
           "type": "http",
-          "url": "https://barabas.plainsight.pro/mcp"
+          "url": "https://brain.plainsight.pro/mcp"
         }
       }
     }
@@ -123,7 +123,7 @@ The exact set of tools depends on your role and on which features are switched o
 !!! info "Admin-only for now"
     Automated repository review and the secret vault are visible to Brain admins only. For everyone else these tools don't appear at all, which is on purpose.
 
-To see what the Brain keeps for you, open [My Brain](https://barabas.plainsight.pro/my-brain).
+To see what the Brain keeps for you, open [My Brain](https://brain.plainsight.pro/my-brain).
 
 ## Combining with Other MCP Servers
 
@@ -134,7 +134,7 @@ The Brain works alongside other MCP servers. In a project `.mcp.json`, add them 
   "mcpServers": {
     "plainsight-brain": {
       "type": "http",
-      "url": "https://barabas.plainsight.pro/mcp"
+      "url": "https://brain.plainsight.pro/mcp"
     },
     "databricks": {
       "command": "uv",
@@ -166,9 +166,9 @@ The Brain reads who you are from your sign-in. Almost everyone is in the first r
 | `plainsight-brain` shows as disconnected in `/mcp` | Run `/mcp`, select the server and reconnect. The token may have expired. |
 | 401 Unauthorized on Brain tools | Same: reconnect through `/mcp`. |
 | Tools appear but calls fail | Check `/mcp` for details. A common cause is Entra consent not yet granted for your account. |
-| Not sure if it's you or the service | Open [barabas.plainsight.pro/readyz](https://barabas.plainsight.pro/readyz). It needs no login and reports whether the Brain and its stores are reachable. |
+| Not sure if it's you or the service | Open [brain.plainsight.pro/readyz](https://brain.plainsight.pro/readyz). It needs no login and reports whether the Brain and its stores are reachable. |
 | Server returns 503 | The server is starting up. Wait about 30 seconds and retry. |
-| Still connected to an old address | If your config points at a `*.azurecontainerapps.io` URL, replace it with `https://barabas.plainsight.pro/mcp` and sign in again. |
+| Still connected to an old address | If your config points at a legacy hostname or `*.azurecontainerapps.io` URL, replace it with `https://brain.plainsight.pro/mcp` and sign in again. |
 
 ## Related
 
