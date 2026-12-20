@@ -121,7 +121,7 @@ So we didn't pick the graph instead of the documents. We put it on top. Document
 
 Keeping them as two separate blocks is deliberate too. The knowledge engine owns our documents and who may read them. The relationship map owns the connections, and it takes them from more than documents: the Brain, our numbers and our workflows can feed it as well. The map is never the source of truth. It points back to where each fact lives, so the original system keeps deciding who may see it.
 
-Your own memories get a graph too. Only you can see that one: it's under [My Graph](https://barabas.plainsight.pro/my-brain/graph).
+Your own memories get a graph too. Only you can see that one: it's under [My Graph](https://brain.plainsight.pro/my-brain/graph).
 
 ## Bring your own front end
 
@@ -135,7 +135,7 @@ There are two doors in:
 For the second door, everything starts from one address:
 
 ```text
-https://barabas.plainsight.pro/mcp
+https://brain.plainsight.pro/mcp
 ```
 
 You sign in with your `@plainsight.pro` account. There are no tokens to copy, no secrets to store and nothing to install on your laptop. The first time you connect, your tool opens a browser window, you log in, and that's it.
@@ -144,7 +144,7 @@ You sign in with your `@plainsight.pro` account. There are no tokens to copy, no
     Run this once in your terminal and sign in when your browser opens:
 
     ```bash
-    claude mcp add --transport http plainsight-brain https://barabas.plainsight.pro/mcp
+    claude mcp add --transport http plainsight-brain https://brain.plainsight.pro/mcp
     ```
 
     Type `/mcp` inside Claude Code to check that `plainsight-brain` shows as connected. For the deeper setup, see [Connect Plainsight Brain to Claude Code](../technical-guidelines/plainsight-ai/agentic-development/plainsight-brain.md).
@@ -154,7 +154,7 @@ You sign in with your `@plainsight.pro` account. There are no tokens to copy, no
 
     ```toml
     [mcp_servers.plainsight_brain]
-    url = "https://barabas.plainsight.pro/mcp"
+    url = "https://brain.plainsight.pro/mcp"
     ```
 
 ??? info "Cursor"
@@ -164,7 +164,7 @@ You sign in with your `@plainsight.pro` account. There are no tokens to copy, no
     {
       "mcpServers": {
         "plainsight-brain": {
-          "url": "https://barabas.plainsight.pro/mcp"
+          "url": "https://brain.plainsight.pro/mcp"
         }
       }
     }
@@ -178,14 +178,14 @@ You sign in with your `@plainsight.pro` account. There are no tokens to copy, no
       "servers": {
         "plainsight-brain": {
           "type": "http",
-          "url": "https://barabas.plainsight.pro/mcp"
+          "url": "https://brain.plainsight.pro/mcp"
         }
       }
     }
     ```
 
 ??? info "Anything else"
-    Any tool that supports remote MCP servers over HTTP works the same way. Point it at `https://barabas.plainsight.pro/mcp` and complete the sign-in when the browser opens.
+    Any tool that supports remote MCP servers over HTTP works the same way. Point it at `https://brain.plainsight.pro/mcp` and complete the sign-in when the browser opens.
 
 !!! tip "Check that it worked"
     Ask your agent: *"Run brain_start for the project I'm working on."* If it comes back with a project brief and a session id, you're in. If it says unauthorized, sign in again through your tool.
@@ -196,17 +196,17 @@ Working in Claude Code every day? [Connect Plainsight Brain to Claude Code](../t
 
 A memory you can't see is a memory you can't trust. So everyone at Plainsight gets a window into their own Brain.
 
-The Brain gets filled while you work, through your agent. [My Brain](https://barabas.plainsight.pro/my-brain) is where you look back: a web app that shows everything the Brain keeps for you, and lets you correct it. You don't need any special rights. Sign in with your Plainsight account and you see your own space, nobody else's.
+The Brain gets filled while you work, through your agent. [My Brain](https://brain.plainsight.pro/my-brain) is where you look back: a web app that shows everything the Brain keeps for you, and lets you correct it. You don't need any special rights. Sign in with your Plainsight account and you see your own space, nobody else's.
 
 | Area | What you'll find there |
 |---|---|
-| [**Overview**](https://barabas.plainsight.pro/my-brain) | Your space at a glance: memories, projects, recent sessions, and what stays private, in plain words. |
-| [**Memories**](https://barabas.plainsight.pro/my-brain/memories) | Everything it remembers for you. Search by meaning, edit (the old version stays in the history), archive or delete. |
-| [**Projects**](https://barabas.plainsight.pro/my-brain/projects) | The projects you worked on or that were shared with you, and who you've shared yours with. |
-| [**Deliverables**](https://barabas.plainsight.pro/my-brain/deliverables) | A private library for reports, specs and PDFs. Shared with a project or the company only when you choose. |
-| [**Sessions**](https://barabas.plainsight.pro/my-brain/sessions) | What your agent worked on, how long it took and how many prompts it needed. |
-| [**Our Brain**](https://barabas.plainsight.pro/my-brain/our-brain) | The team side: the strongest lessons, plus one search across lessons, the playbook and our standards. Names are scrubbed, so who contributed stays private. |
-| [**My Graph**](https://barabas.plainsight.pro/my-brain/graph) | Your own memories drawn as a graph of people, systems and decisions. Only you can see it. |
+| [**Overview**](https://brain.plainsight.pro/my-brain) | Your space at a glance: memories, projects, recent sessions, and what stays private, in plain words. |
+| [**Memories**](https://brain.plainsight.pro/my-brain/memories) | Everything it remembers for you. Search by meaning, edit (the old version stays in the history), archive or delete. |
+| [**Projects**](https://brain.plainsight.pro/my-brain/projects) | The projects you worked on or that were shared with you, and who you've shared yours with. |
+| [**Deliverables**](https://brain.plainsight.pro/my-brain/deliverables) | A private library for reports, specs and PDFs. Shared with a project or the company only when you choose. |
+| [**Sessions**](https://brain.plainsight.pro/my-brain/sessions) | What your agent worked on, how long it took and how many prompts it needed. |
+| [**Our Brain**](https://brain.plainsight.pro/my-brain/our-brain) | The team side: the strongest lessons, plus one search across lessons, the playbook and our standards. Names are scrubbed, so who contributed stays private. |
+| [**My Graph**](https://brain.plainsight.pro/my-brain/graph) | Your own memories drawn as a graph of people, systems and decisions. Only you can see it. |
 
 ### Your first visit
 
